@@ -32,7 +32,7 @@ I'm passionate about turning raw data into actionable insights. Proficient in Py
 
 ---
 
-## 🚀 Current Goals
+## 🚀 Current Goal
 
 - ✅ working on an **Employee Salary Prediction Model** using Python and machine learning techniques.
 - ✅ Learn advanced SQL and Python for data manipulation.  
